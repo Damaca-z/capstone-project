@@ -1,11 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coding Hub | Build, learn and ship together</title>
+<meta name="description" content="Coding Hub is a collaborative platform for developers and tech enthusiasts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
 </head>
 <body>
-    
+<header class="nav glass">
+  <a class="logo" href="index.html">&lt;Coding<span>Hub</span>&gt;</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="membership.html">Membership</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary" href="membership.html" style="padding:.45rem .9rem">Get Started</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <span class="eyebrow">collaborative platform for developers</span>
+      <h1>Write code. Grow together. <em>Ship real things.</em></h1>
+      <p class="lead">Coding Hub is a collaborative community and learning platform for developers, students and tech enthusiasts of all skill levels. Join hands-on workshops, peer mentorship, open-source projects and real-world coding challenges.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="membership.html">Get Started</a>
+        <a class="btn btn-ghost" href="membership.html#login">Login</a>
+      </div>
+    </div>
+    <div class="glass terminal" aria-hidden="true">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div><span class="g">$</span> hub join --community</div>
+      <div class="c">// welcome, builder</div>
+      <div><span class="g">$</span> hub events --upcoming</div>
+      <div class="c">// workshops, hackathons, study groups</div>
+      <div><span class="g">$</span> hub mentor --match</span></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="glass card stats">
+      <div class="stat"><b>1,200+</b>members</div>
+      <div class="stat"><b>60+</b>workshops</div>
+      <div class="stat"><b>35</b>open-source projects</div>
+      <div class="stat"><b>120</b>mentors</div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <span class="eyebrow">upcoming events</span>
+    <h2>Featured events</h2>
+    <p style="margin-bottom:1.5rem">Sample listings. Full schedule and RSVP on the Events page.</p>
+    <div class="grid grid-3">
+      <article class="glass card"><span class="tag">Workshop · Online</span><h3>Git &amp; GitHub Workflow</h3><p>Branching, pull requests and code review from scratch.</p></article>
+      <article class="glass card"><span class="tag">Hackathon · In person</span><h3>48-Hour Build Weekend</h3><p>Team up, pick a challenge and ship a working demo.</p></article>
+      <article class="glass card"><span class="tag">Study group · Online</span><h3>Algorithms Night</h3><p>Weekly problem solving with peers and mentors.</p></article>
+    </div>
+    <div class="btn-row"><a class="btn btn-ghost" href="events.html">See all events</a></div>
+  </section>
+
+  <section class="wrap">
+    <span class="eyebrow">community highlights</span>
+    <h2>What members are building</h2>
+    <div class="grid grid-3" style="margin-top:1.2rem">
+      <div class="glass card"><h3>Open-source sprints</h3><p>Members contribute to real repositories and get reviews from maintainers.</p></div>
+      <div class="glass card"><h3>Peer mentorship</h3><p>Pair with someone a few steps ahead, then mentor someone behind you.</p></div>
+      <div class="glass card"><h3>Coding challenges</h3><p>Practical problems that mirror the work you will do on the job.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <span class="eyebrow">testimonials</span>
+    <h2>Words from the community</h2>
+    <div class="grid grid-3" style="margin-top:1.2rem">
+      <div class="glass card quote"><p>"My first pull request got merged after a mentor walked me through it."</p><small>— Godson Abittey:, student</small></div>
+      <div class="glass card quote"><p>"The hackathon taught me more about teamwork than any course."</p><small>— Jane Dawson:, junior developer</small></div>
+      <div class="glass card quote"><p>"Mentoring here sharpened how I explain and design systems."</p><small>— Eng. Thimothy Wear:, senior engineer</small></div>
+    </div>
+    <p style="margin-top:1rem;font-size:.85rem">Placeholder testimonials. I stated my journey with CodingHub and now I am making millions. :"Prof. Bismark Quaye"</p>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Coding Hub</span><span><a href="about.html">About</a> · <a href="events.html">Events</a> · <a href="contact.html">Contact</a></span></div></footer>
 </body>
 </html>
