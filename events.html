@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events | Coding Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
+</head>
+<body>
+<header class="nav glass">
+  <a class="logo" href="index.html">&lt;Coding<span>Hub</span>/&gt;</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="membership.html">Membership</a>
+    <a href="events.html" aria-current="page">Events</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary" href="membership.html" style="padding:.45rem .9rem">Get Started</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap">
+    <span class="eyebrow">events</span>
+    <h1>Workshops, hackathons and study groups</h1>
+    <p style="margin-top:1rem;max-width:62ch">Filter by type or format, then RSVP in one click. Dates below are samples to replace with your real schedule.</p>
+
+    <div class="filters" role="group" aria-label="Filter by type" id="typeFilters">
+      <button class="chip" data-type="all" aria-pressed="true">All</button>
+      <button class="chip" data-type="Workshop" aria-pressed="false">Workshops</button>
+      <button class="chip" data-type="Hackathon" aria-pressed="false">Hackathons</button>
+      <button class="chip" data-type="Study group" aria-pressed="false">Study groups</button>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by format" id="formatFilters" style="margin-top:-.6rem">
+      <button class="chip" data-format="all" aria-pressed="true">Any format</button>
+      <button class="chip" data-format="Online" aria-pressed="false">Online</button>
+      <button class="chip" data-format="In person" aria-pressed="false">In person</button>
+    </div>
+
+    <div class="grid" id="eventList" style="gap:1rem"></div>
+    <p class="empty glass" id="empty" hidden>No events match those filters.</p>
+    <p style="margin-top:1rem;font-size:.85rem" id="rsvpNote">RSVPs are saved in this browser only (demo). Connect to a backend to confirm by email.</p>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Coding Hub</span><span><a href="about.html">About</a> · <a href="events.html">Events</a> · <a href="contact.html">Contact</a></span></div></footer>
+
+</body>
+</html>

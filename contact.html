@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Coding Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
+</head>
+<body>
+<header class="nav glass">
+  <a class="logo" href="index.html">&lt;Coding<span>Hub</span>/&gt;</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="membership.html">Membership</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+    <a class="btn btn-primary" href="membership.html" style="padding:.45rem .9rem">Get Started</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap">
+    <span class="eyebrow">contact</span>
+    <h1>Questions? Let's talk.</h1>
+    <p style="margin-top:1rem;max-width:60ch">Reach out about membership, events, partnerships or mentoring. We reply as soon as we can.</p>
+
+    <div class="split" style="margin-top:2rem">
+      <div class="glass card">
+        <h2>Send an inquiry</h2>
+        <form data-demo="contact" data-msg="Thanks! Your message was captured (demo). Connect this form to your email or backend service.">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Topic
+            <select name="topic">
+              <option>General question</option>
+              <option>Membership</option>
+              <option>Events &amp; RSVP</option>
+              <option>Mentorship</option>
+              <option>Partnerships</option>
+              <option>Technical support</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+
+      <aside class="grid">
+        <div class="glass card">
+          <h3>Community support</h3>
+          <p>Email: <a href="mailto:support@codinghub.example">support@codinghub.example</a></p>
+          <p style="font-size:.85rem">Placeholder address. Replace with your own.</p>
+        </div>
+        <div class="glass card">
+          <h3>Social channels</h3>
+          <div class="socials">
+            <a href="#">GitHub</a><a href="#">Discord</a><a href="#">X / Twitter</a><a href="#">LinkedIn</a><a href="#">YouTube</a>
+          </div>
+          <p style="font-size:.85rem;margin-top:.8rem">Links are placeholders.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <span class="eyebrow">faq</span>
+    <h2>Frequently asked questions</h2>
+    <div class="grid" style="margin-top:1.2rem;gap:.8rem">
+      <details class="glass"><summary>Do I need experience to join?</summary><p>No. Coding Hub welcomes complete beginners as well as experienced engineers. Tracks and events are labelled by level.</p></details>
+      <details class="glass"><summary>Is membership free?</summary><p>Yes, the Free Community tier costs nothing. Pro Builder adds 1:1 mentoring, project reviews and member-only workshops.</p></details>
+      <details class="glass"><summary>How do I RSVP to an event?</summary><p>Open the Events page, find your event and press RSVP. Press the button again to cancel.</p></details>
+      <details class="glass"><summary>Can I become a mentor?</summary><p>Yes. Choose "Mentorship" in the contact form above and tell us about your experience and availability.</p></details>
+      <details class="glass"><summary>I forgot my password. What now?</summary><p>Go to Membership, open the Forgot password tab and enter your email to receive a reset link.</p></details>
+      <details class="glass"><summary>Are events online or in person?</summary><p>Both. Each event shows its format, and you can filter the schedule by Online or In person.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Coding Hub</span><span><a href="about.html">About</a> · <a href="events.html">Events</a> · <a href="contact.html">Contact</a></span></div></footer>
+</body>
+</html>
